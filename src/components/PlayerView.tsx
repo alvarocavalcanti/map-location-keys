@@ -169,7 +169,7 @@ const PlayerView: React.FC = () => {
                                 className="w-full px-3 py-2 mb-3 border border-gray-300 dark:border-gray-600 rounded bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
                                 placeholder="Enter your notes about this location..."
                               />
-                              <div className="grid grid-cols-4 gap-2 text-center">
+                              <div className="grid grid-cols-2 min-[480px]:grid-cols-4 gap-2 text-center">
                                 <button
                                   onClick={() => handleSave(locationKey)}
                                   className="px-4 py-2 bg-blue-600 border-2 border-blue-600 text-white rounded hover:bg-blue-700 hover:border-blue-700 font-medium transition-colors"
@@ -200,7 +200,7 @@ const PlayerView: React.FC = () => {
                               ) : (
                                 <p className="text-gray-500 dark:text-gray-400 italic mb-3">No additional information provided.</p>
                               )}
-                              <div className="grid grid-cols-4 gap-2 text-center">
+                              <div className="grid grid-cols-2 min-[480px]:grid-cols-4 gap-2 text-center">
                                 <button
                                   onClick={() => showOnMap(locationKey.id)}
                                   className="px-4 py-2 bg-gray-500 border-2 border-gray-500 text-white rounded hover:bg-gray-600 hover:border-gray-600 font-medium transition-colors"

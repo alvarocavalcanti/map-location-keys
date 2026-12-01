@@ -157,7 +157,7 @@ const LocationKeys: React.FC<{
                             )}
                           </div>
                         )}
-                        <div className="grid grid-cols-4 gap-2 text-center mt-1">
+                        <div className="grid grid-cols-2 min-[480px]:grid-cols-4 gap-2 text-center mt-1">
                           <Link to={`/location-key/${locationKey.id}`}>
                             <button
                               onClick={() =>

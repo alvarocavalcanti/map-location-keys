@@ -1,5 +1,14 @@
 # Release Notes
 
+## Version 2026-12-01
+
+### Bug Fix: Mobile Button Overflow
+
+- Fixed action button labels (Edit, Show, Save, Cancel) overflowing their buttons in narrow and mobile popovers
+- Action rows now reflow to two columns below 480px; the layout is unchanged at 500px and wider
+
+---
+
 ## Version 2026-07-11
 
 ### GM View Player Information Setting

@@ -6,6 +6,14 @@ export interface ReleaseHighlight {
 
 export const releaseHighlights: ReleaseHighlight[] = [
   {
+    version: "2026-12-01",
+    date: "December 1, 2026",
+    highlights: [
+      "📱 Action buttons now wrap to two columns in narrow popovers so labels no longer overflow on mobile",
+      "🖥️ Layout is unchanged at 500px and wider popovers",
+    ]
+  },
+  {
     version: "2026-09-02",
     date: "September 2, 2026",
     highlights: [

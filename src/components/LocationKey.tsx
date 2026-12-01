@@ -101,7 +101,7 @@ const LocationKey: React.FC<{
           />
           <span className="text-gray-900 dark:text-white">Allow players to edit player information</span>
         </label>
-        <div className="grid grid-cols-4 gap-2 text-center mt-2">
+        <div className="grid grid-cols-2 min-[480px]:grid-cols-4 gap-2 text-center mt-2">
           <button
             onClick={() => handleSave()}
             className="px-4 py-2 bg-theme-primary border-2 border-theme-primary text-white rounded font-medium transition-colors"

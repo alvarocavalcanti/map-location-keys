@@ -46,7 +46,7 @@
     "@owlbear-rodeo/sdk": "^3.1.0",
     "@vitejs/plugin-react": "^6.3.1",
     "file-saver": "^2.0.5",
-    "js-yaml": "^5.5.1",
+    "js-yaml": "^5.6.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-markdown": "^10.1.0",

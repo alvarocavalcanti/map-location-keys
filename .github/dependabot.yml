@@ -8,16 +8,6 @@ updates:
     # Major upgrades blocked by peer conflicts — see #63.
     # Remove each entry as its migration lands; security updates are unaffected.
     ignore:
-      - dependency-name: "react"
-        update-types: ["version-update:semver-major"]
-      - dependency-name: "react-dom"
-        update-types: ["version-update:semver-major"]
-      - dependency-name: "react-router"
-        update-types: ["version-update:semver-major"]
-      - dependency-name: "react-router-dom"
-        update-types: ["version-update:semver-major"]
-      - dependency-name: "@types/react-dom"
-        update-types: ["version-update:semver-major"]
       - dependency-name: "@fortawesome/*"
         update-types: ["version-update:semver-major"]
     groups:

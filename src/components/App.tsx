@@ -1,6 +1,6 @@
 import OBR from "@owlbear-rodeo/sdk";
 import React, { useEffect, useState } from "react";
-import { BrowserRouter } from "react-router-dom";
+import { BrowserRouter } from "react-router";
 
 import SceneNotReady from "./SceneNotReady";
 import SPA from "./SPA";

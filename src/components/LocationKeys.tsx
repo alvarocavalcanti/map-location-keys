@@ -1,7 +1,7 @@
 import { LocationKey } from "../@types/types";
 import OBR from "@owlbear-rodeo/sdk";
 import React, { useEffect } from "react";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import MarkdownRenderer from "./util/MarkdownRenderer";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faEye, faEyeSlash, faPencil } from "@fortawesome/free-solid-svg-icons";

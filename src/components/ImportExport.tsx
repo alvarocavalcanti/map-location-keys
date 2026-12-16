@@ -3,7 +3,7 @@ import OBR, { buildText, Item } from "@owlbear-rodeo/sdk";
 import { saveAs } from "file-saver";
 import { load, dump, JSON_SCHEMA } from "js-yaml";
 import React from "react";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 
 import { ID } from "../main";
 import { paths } from "./util/constants";

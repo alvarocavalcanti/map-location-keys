@@ -5,9 +5,6 @@ updates:
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
-    # Major upgrades blocked by peer conflicts — see #63.
-    # Remove each entry as its migration lands; security updates are unaffected.
-    ignore:
     groups:
       development-dependencies:
         dependency-type: "development"

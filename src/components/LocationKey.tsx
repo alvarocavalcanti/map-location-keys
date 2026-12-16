@@ -1,5 +1,5 @@
 import React from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 
 import type { LocationKey } from "../@types/types";
 import OBR from "@owlbear-rodeo/sdk";

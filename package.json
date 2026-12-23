@@ -35,7 +35,7 @@
     "nanoid": "^3.3.17",
     "undici": "^7.29.1",
     "source-map-js": "^1.2.2",
-    "postcss-selector-parser": "^7.1.7"
+    "postcss-selector-parser": "^7.1.8"
   },
   "dependencies": {
     "@fortawesome/fontawesome-svg-core": "^7.3.1",

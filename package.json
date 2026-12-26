@@ -44,13 +44,13 @@
     "@fortawesome/free-solid-svg-icons": "^7.3.1",
     "@fortawesome/react-fontawesome": "^3.5.0",
     "@owlbear-rodeo/sdk": "^3.1.0",
-    "@vitejs/plugin-react": "^6.3.1",
+    "@vitejs/plugin-react": "^6.4.0",
     "file-saver": "^2.0.5",
-    "js-yaml": "^5.6.0",
+    "js-yaml": "^5.6.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-markdown": "^10.1.0",
-    "react-router": "^8.5.4",
+    "react-router": "^8.5.5",
     "react-youtube": "^10.1.0"
   }
 }
